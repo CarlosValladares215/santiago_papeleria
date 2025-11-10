@@ -1,0 +1,16 @@
+# Archivos temporales
+/vendor/
+/var/cache/
+/var/logs/
+/app/config/parameters.php
+/config/settings.inc.php
+
+# Archivos del sistema local
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Archivos de entorno
+.env
+.env.local

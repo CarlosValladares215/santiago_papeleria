@@ -1,0 +1,16 @@
+/vendor/
+/var/
+/app/config/parameters.php
+/config/settings.inc.php
+.env
+.env.local
+/cache/
+/logs/
+/tmp/
+/install/
+/docs/
+/admin/autoupgrade/
+/.idea/
+/.vscode/
+/.DS_Store
+/Thumbs.db
